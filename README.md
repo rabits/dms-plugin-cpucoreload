@@ -1,5 +1,7 @@
 # CPU Core Load
 
+![Preview](preview.png)
+
 DankMaterialShell plugin for the Dank Bar that shows per-CPU-core load bars and an optional CPU utilization history graph.
 
 ## Features
