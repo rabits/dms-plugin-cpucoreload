@@ -1,0 +1,14 @@
+{
+  "id": "cpuCoreLoad",
+  "name": "CPU Core Load",
+  "description": "Dank Bar widget showing per-CPU-core load as bars with.",
+  "version": "1.1.0",
+  "author": "Rabit",
+  "icon": "memory",
+  "type": "widget",
+  "component": "./CpuCoreLoadWidget.qml",
+  "settings": "./CpuCoreLoadSettings.qml",
+  "capabilities": ["dankbar-widget"],
+  "permissions": ["settings_read", "settings_write"],
+  "requires_dms": ">=1.2.0"
+}
