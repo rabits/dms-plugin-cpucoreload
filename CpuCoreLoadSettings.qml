@@ -3,6 +3,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 /**
  * DMS configurator UI for the CPU Core Load plugin.
@@ -137,7 +138,7 @@ PluginSettings {
             }
         }
 
-        DankToggle {
+        DToggle {
             id: toggle
             anchors.verticalCenter: parent.verticalCenter
             checked: inlineToggleSetting.value
@@ -198,7 +199,7 @@ PluginSettings {
             return map;
         }
 
-        DankDropdown {
+        DDropdown {
             width: inlineSelectionSetting.width
             text: inlineSelectionSetting.label
             description: inlineSelectionSetting.description
@@ -249,7 +250,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankSlider {
+        DSlider {
             width: inlineSliderSetting.width
             value: inlineSliderSetting.value
             minimum: inlineSliderSetting.minimum
